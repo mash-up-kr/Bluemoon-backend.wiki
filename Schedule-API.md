@@ -1,3 +1,27 @@
+# Schedule API(Json Protocol)
+
+## 일정을 받아오는 API
+
+### Request
+
+- end point : GET /v1/schedule/lists
+
+### Response
+
+#### success
+
+- Http status code : 200
+- body
+
+| key    | value          | type        | info       |
+| ------ | -------------- | ----------- | ---------- |
+| code   | 200            | Integer     | 응답코드   |
+| msg    | OK             | String      | 응답메시지 |
+| result | result 값 참조 | json object | 결과 값    |
+
+- result
+
+```json
 {
   "result" : [
       {
@@ -33,3 +57,14 @@
 
 }
 
+```
+
+#### fail
+
+- Http status code : 500
+- body
+
+| key  | value                 | type    | info       |
+| ---- | --------------------- | ------- | ---------- |
+| code | 500                   | Integer | 응답코드   |
+| msg  | Internal Server Error | String  | 응답메시지 |

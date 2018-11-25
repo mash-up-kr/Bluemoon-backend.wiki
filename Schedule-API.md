@@ -4,7 +4,7 @@
 
 ### Request
 
-- end point : GET /v1/schedule/lists
+- end point : GET /v1/schedule/list
 
 ### Response
 
